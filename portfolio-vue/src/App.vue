@@ -220,7 +220,7 @@ function handleImageError(event: Event, name: string) {
           <article class="card">
             <HeFilledJobStatusLevel class="card__icon" />
             <h3>Experience</h3>
-            <p>2 years of experience<br />Full Stack Web Developer</p>
+            <p>Dashur AI<br />2 years of experience<br />Full Stack Web Developer</p>
           </article>
 
           <article class="card">

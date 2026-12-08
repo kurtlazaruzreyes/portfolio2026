@@ -3,11 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "tsc",
-    "dev": "tsc --watch",
-    "serve": "npx serve ."
-  },
-  "devDependencies": {
-    "typescript": "^5.9.3"
+    "build": "npm --prefix portfolio-vue install --include=dev && npm --prefix portfolio-vue run build",
+    "dev": "npm --prefix portfolio-vue run dev"
   }
 }
