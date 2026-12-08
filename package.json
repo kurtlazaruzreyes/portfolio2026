@@ -1,0 +1,13 @@
+{
+  "name": "kurt-lazaruz-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "serve": "npx serve ."
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
