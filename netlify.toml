@@ -1,4 +1,7 @@
 [build]
+  # The Vue/Vite portfolio lives in this subfolder
   base = "portfolio-vue"
+  # Install the portfolio's own dependencies (incl. dev tools like vue-tsc and vite) before building
   command = "npm install --include=dev && npm run build"
+  # Relative to the base directory
   publish = "dist"
