@@ -173,7 +173,7 @@ function handleImageError(event: Event, name: string) {
       </div>
 
       <div class="hero__actions">
-        <a class="btn" href="/assets/Kurt-Lazaruz-Reyes-CV.pdf" download>Download CV</a>
+        <a class="btn" href="/assets/Resume_Reyes,Kurt.pdf" download>Download CV</a>
         <a class="btn btn--primary" href="#contacts">Contact Me!</a>
       </div>
 
